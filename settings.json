@@ -1,0 +1,169 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "search": {
+    "center_on_match": false
+  },
+  "git": {
+    "hunk_style": "staged_hollow",
+    "inline_blame": {
+      "show_commit_summary": true,
+      "location": "status_bar"
+    },
+    "diff_base": "head"
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "edit_predictions": {
+    "copilot": {
+      "prediction_debounce": 0
+    },
+    "provider": "none"
+  },
+  "agent": {
+    "inline_assistant_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-6-astra",
+      "enable_thinking": false
+    },
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "auto_update": false,
+  "cli_default_open_behavior": "existing_window",
+  "prettier": {
+    "allowed": true
+  },
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "fast": false
+      },
+      "type": "registry"
+    }
+  },
+  // VS Code keybindings
+  "base_keymap": "VSCode",
+
+  // Use the exact names shown after installing the extensions
+  "theme": {
+    "mode": "system",
+    "light": "Gruvbox Light Soft",
+    "dark": "VSCode Dark Modern"
+  },
+  "icon_theme": "VSCode Icons for Zed (Dark)",
+
+  // Fonts (VS Code defaults: Menlo on macOS, Consolas on Windows)
+  // "buffer_font_family": "Menlo",
+
+  // Layout: sidebars on the left, terminal at the bottom
+  "project_panel": { "dock": "left" },
+  "git_panel": {
+    "show_count_badge": true,
+    "commit_editor": "expanded",
+    "entry_primary_click_action": "file_diff",
+    "folder_indicator": "icon",
+    "file_icons": false,
+    "tree_view": false,
+    "collapse_untracked_diff": false,
+    "group_by": "staging",
+    "status_style": "icon",
+    "dock": "left"
+  },
+  "outline_panel": { "dock": "left" },
+  "terminal": {
+    "font_family": "MesloLGS NF",
+    "dock": "bottom",
+    "detect_venv": "off"
+  },
+
+  // Tabs behave like VS Code (single-click opens an italic preview tab)
+  "preview_tabs": { "enabled": true },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "close_position": "right"
+  },
+  "tab_bar": { "show_nav_history_buttons": false },
+
+  // Editor chrome
+  // "minimap": { "show": "always" },
+  "indent_guides": { "enabled": true },
+  "toolbar": { "breadcrumbs": true },
+  "show_whitespaces": "selection",
+
+  // Hide Zed-specific panel buttons you don't need
+  "collaboration_panel": { "button": true },
+  "format_on_save": "on",
+  "formatter": "auto",
+  "tab_size": 2,
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "soft_wrap": "editor_width",
+  "languages": {
+    "TypeScript": {
+      "tab_size": 2
+    },
+    "JSON": {
+      "formatter": "prettier",
+      "tab_size": 2
+    },
+    "JSONC": {
+      "formatter": "prettier",
+      "tab_size": 2
+    },
+    "YAML": {
+      "formatter": "prettier",
+      "tab_size": 2
+    },
+    "TOML": {
+      "formatter": "language_server"
+    },
+    "Python": {
+      "preferred_line_length": 120,
+      "tab_size": 4,
+      "language_servers": [
+        // Enable ty, disable basedpyright, and enable all
+        // other registered language servers (ruff, pylsp, pyright).
+        // "ty",
+        "pyrefly",
+        "ruff"
+      ],
+      "code_actions_on_format": {
+        "source.organizeImports.ruff": true,
+        "source.fixAll.ruff": true
+      },
+      "formatter": {
+        "language_server": {
+          "name": "ruff"
+        }
+      }
+    }
+  },
+  "wsl_connections": [
+    {
+      "distro_name": "Debian",
+      "user": null,
+      "projects": [
+        {
+          "paths": ["/home/ldkv/dev/pixel-backup"]
+        }
+      ]
+    }
+  ],
+  "ui_font_size": 16,
+  "buffer_font_size": 15
+}
