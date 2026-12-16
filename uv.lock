@@ -91,7 +91,7 @@ wheels = [
 
 [[package]]
 name = "django-bolt"
-version = "0.13.0"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
@@ -104,13 +104,13 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uvloop", marker = "sys_platform != 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c0/34/1e7cefc7b417e6e11156a2acb05eaa95919b0998ae40299108ad39622098/django_bolt-0.13.0.tar.gz", hash = "sha256:feaeb992daab0662769e74d548bb3e5c6094b51fbb9d928d34ff681aee6203ef", size = 2074661, upload-time = "2026-10-24T14:19:35.69Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1c/00/27a7037165f69d9dad1b930716e43773ce86ef428e516ead22f79809fb5e/django_bolt-0.14.0.tar.gz", hash = "sha256:2da267d1bece65e7897ee89b61876f136bf34a81ad80c266bbdaa64a0f1ba8d5", size = 3161118, upload-time = "2026-12-13T00:26:10.017Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a7/4f/2d16e6c96b2f2eb027526cc149ddf28f48d12404e9a491f91e8f0add4ed4/django_bolt-0.13.0-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:c745579c2e878622d5693af908e4530d7c26483d1e197fcd92ae6b6a2582431b", size = 5735741, upload-time = "2026-10-24T14:19:16.671Z" },
-    { url = "https://files.pythonhosted.org/packages/41/b1/4928755001e20ae84a7428e4b86a101312fa0fd295715f4435bd4cb0c7c2/django_bolt-0.13.0-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:884e918dd3cb90671e35293b2c8ceceb543afb7d3937fa275f8dd6a432197e6f", size = 5294074, upload-time = "2026-10-24T14:19:18.616Z" },
-    { url = "https://files.pythonhosted.org/packages/15/a5/18f5a724e7421d0f1a108a0aad8b8d4d3a28259ab5966ae1591acaf5b0fc/django_bolt-0.13.0-cp312-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:e0a371e0188adb6b188ad50787e90d81d4af9046bb6de83df42b266b377e1723", size = 5669774, upload-time = "2026-10-24T14:19:20.241Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/f1/67254b759e88d257e76ae435a0bbd9f72ae0bd3790d072f83618a453ede0/django_bolt-0.13.0-cp312-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a93f081411505df78bc7c5696beeb853c1daf8cc2ad641068acceea3e3de0658", size = 5977099, upload-time = "2026-10-24T14:19:21.865Z" },
-    { url = "https://files.pythonhosted.org/packages/58/70/7dcc119f51971c54d8192c2c6ed23c1de917fb676019a6a97355fbbb91e3/django_bolt-0.13.0-cp312-abi3-win_amd64.whl", hash = "sha256:fb062e05aea7cff22626e484ebc55827c941fbae61bb5caa837d25249ecffed9", size = 5291060, upload-time = "2026-10-24T14:19:24.098Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/c0/7881eadf6ab3b408ed918c383e4efb056d1c73136fd268945c4901764a98/django_bolt-0.14.0-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:bc69928194c083d3670402ad7f35f53e8183cceed76f5d15389fa7e05672d4a0", size = 6419942, upload-time = "2026-12-13T00:25:52.246Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/4a/6636f4a03ec524ecf8c06e89e1ad80766c4cbc8ea0718a5384ed2fc6d07b/django_bolt-0.14.0-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:0efb3ada56ba2022b6e80b5e2d965c1635d56645945aeb1db02c8a4e998807c7", size = 5945247, upload-time = "2026-12-13T00:25:54.113Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/cb/3843c4ff697e04378cffb1ad9bdc718c9bf5723cfa35bda7bb40e3212770/django_bolt-0.14.0-cp312-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:707883432ef5e14806ef171b83e5bff11b5456c7be429b04810b8b52803bc285", size = 6371873, upload-time = "2026-12-13T00:25:56.352Z" },
+    { url = "https://files.pythonhosted.org/packages/94/5b/d09271599de4ae71ab97091e4a4e02883929b3e562a99e3bb4508dcb5b86/django_bolt-0.14.0-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4fc90fc99df2265a37c7b38a783d76033ca6ab045dc4767858a33329a57c31b4", size = 6689727, upload-time = "2026-12-13T00:25:58.039Z" },
+    { url = "https://files.pythonhosted.org/packages/26/6e/2e4c425e9c30025da9652a05e2cbe7e4549c70c39a56e501f066da734493/django_bolt-0.14.0-cp312-abi3-win_amd64.whl", hash = "sha256:f7e97da0b0b8cbbfc113f50a847f500135434862a8ff15aef2fcf84866329461", size = 5943867, upload-time = "2026-12-13T00:25:59.854Z" },
 ]
 
 [[package]]
@@ -256,7 +256,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "croniter", specifier = "==7.0.0" },
-    { name = "django-bolt", specifier = "==0.13.0" },
+    { name = "django-bolt", specifier = "==0.14.0" },
     { name = "pydantic-settings", specifier = "==2.16.4" },
     { name = "tzdata", specifier = "==2026.6" },
 ]
